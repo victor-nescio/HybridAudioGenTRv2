@@ -338,7 +338,9 @@ def spektrogram():
                            extent=[0, m.shape[1] * 256 / 16000, 0, m.shape[0]])
             ax.tick_params(length=2)
             if i == 0:
-                ax.set_title(["Real", "H1 (pretrained)", "C4′ (fine-tuned)"][j], fontsize=8, color=MUREKKEP)
+                # R2 (kabul sonrasi) m2: iki uretici yalniz CLAP'te farkli; difuzyon modeli ince ayarlanmadi
+                ax.set_title(["Real", "H1\n(pretrained CLAP)", "C4′\n(fine-tuned CLAP)"][j], fontsize=8,
+                             color=MUREKKEP)
             if j == 0:
                 ax.set_ylabel(f"{SINIF_EN[c]}\nMel band")
             if i == 2:
@@ -393,7 +395,8 @@ def is_akisi():
     ok(0.745, y, y - ok_boyu)
     y_sol = y
     y = kutu(0.51, y - ok_boyu, 0.47, "AudioLDM2 generation",
-             "H1 · C2′ · C3′ (TR) · C4′\n50 clips per class\nGroups A, B and control", TURUNCU_ACIK)
+             "H1 · C2′ · C3′ (TR) · C4′\nonly CLAP replaced; U-Net,\nGPT-2 and FLAN-T5 frozen\n50 clips per class\n"
+             "Groups A, B and control", TURUNCU_ACIK)
     ok(0.255, y_sol, y - ok_boyu); ok(0.745, y, y - ok_boyu); y -= ok_boyu
     y = kutu(0.04, y, 0.92, "Augmented training",
              "ResNet-18 · paired seeds (5 or 3)\ncontent control (label shift) · SpecAugment\n"
@@ -405,7 +408,7 @@ def is_akisi():
              GRI_ACIK)
     ok(0.5, y, y - ok_boyu); y -= ok_boyu
     y = kutu(0.04, y, 0.92, "Main finding",
-             "+0.018 macro-F1 for acoustically distinctive classes\n(95% CI [0.004, 0.033], p = 0.010; pre-registered)\n"
+             "ΔF1 = +0.018 for acoustically distinctive classes\n(95% CI [+0.004, +0.033], p = 0.010; pre-registered)\n"
              "no gain for lowest-F1 classes, control or BEATs\nno added benefit of CLAP fine-tuning", "#ffffff",
              kenar=MAVI, kalin=1.4)
     if y < 0:
