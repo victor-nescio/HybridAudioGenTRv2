@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.10-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%2011.8-EE4C2C)
-![Status](https://img.shields.io/badge/paper-revision%20resubmitted%20to%20IEEE%20Access-00629B)
+[![Paper](https://img.shields.io/badge/IEEE%20Access-10.1109%2FACCESS.2026.3759101-00629B)](https://doi.org/10.1109/ACCESS.2026.3759101)
 ![Seeds](https://img.shields.io/badge/paired%20seeds-42–46-success)
 ![Hardware](https://img.shields.io/badge/GPU-RTX%203060%20·%2012%20GB-76B900)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -12,10 +12,12 @@
 Code and experimental artefacts for the paper:
 
 > **Fine-Tuned CLAP-Guided Text-to-Audio Generative Augmentation for Environmental Sound Classification: A Controlled Multi-Configuration Evaluation**
-> Fatih Doğan Cellat, Fatma Noyan Tekeli — *IEEE Access, revised manuscript (Access-2026-36903), October 2026*
+> Fatih Doğan Cellat, Fatma Noyan Tekeli — *IEEE Access*, vol. 14, 2026, doi: [10.1109/ACCESS.2026.3759101](https://doi.org/10.1109/ACCESS.2026.3759101) (open access, CC BY 4.0)
 
-> **Status (October 2026):** the revised manuscript has been resubmitted. Its code and results are under the
-> git tag **`v2-resubmission`** (`results/v2/`, scripts `15_…`–`26_…`, analysis plan `docs/v2_onkayit.md`).
+> **Status (December 2026):** the paper was accepted on 24 November 2026 and published online (Early Access) on
+> 1 December 2026: [IEEE Xplore](https://ieeexplore.ieee.org/document/11820684). The code and results of the
+> published version are under the git tag **`v2-resubmission`** (`results/v2/`, scripts `15_…`–`26_…`, analysis plan
+> `docs/v2_onkayit.md`); the final round of minor text changes after acceptance did not change any result.
 > The first submission is frozen under the tag `v1-submission` and in `results/v1/`; several of its claims
 > were revised or withdrawn after an audit (see `results/v1/README.md` and the revision summary below).
 
@@ -183,17 +185,18 @@ submission exactly, check out the tag: `git checkout v1-submission`. In short:
 
 ## Citation
 
-The paper is under review at IEEE Access; this entry will be updated upon publication.
-Until then:
+If you use this code or the results, please cite the paper:
 
 ```bibtex
-@misc{cellat2026hybridaudiogen,
-  author = {Cellat, Fatih Do{\u{g}}an and Noyan Tekeli, Fatma},
-  title  = {Fine-Tuned CLAP-Guided Text-to-Audio Generative Augmentation for
-            Environmental Sound Classification: A Controlled
-            Multi-Configuration Evaluation},
-  year   = {2026},
-  note   = {Revised manuscript under review at IEEE Access. Code: https://github.com/victor-nescio/HybridAudioGenTRv2}
+@article{cellat2026finetuned,
+  author  = {Cellat, Fatih Do{\u{g}}an and Noyan Tekeli, Fatma},
+  title   = {Fine-Tuned {CLAP}-Guided Text-to-Audio Generative Augmentation for
+             Environmental Sound Classification: A Controlled
+             Multi-Configuration Evaluation},
+  journal = {IEEE Access},
+  volume  = {14},
+  year    = {2026},
+  doi     = {10.1109/ACCESS.2026.3759101}
 }
 ```
 
@@ -201,7 +204,7 @@ GitHub's *"Cite this repository"* button (from `CITATION.cff`) produces the same
 
 ## Authors
 
-- **Fatih Doğan Cellat** — Department of Statistics, Yıldız Technical University · Head of AI, HDI Sigorta (Talanx Group) — <fdcellat@gmail.com>
+- **Fatih Doğan Cellat** — Department of Statistics, Yıldız Technical University — <fdcellat@gmail.com>
 - **Fatma Noyan Tekeli** — Department of Statistics, Yıldız Technical University
 
 This work was supported by the Yıldız Technical University Scientific Research Projects

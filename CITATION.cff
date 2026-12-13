@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below (under review at IEEE Access)."
+message: "If you use this code, please cite the paper below (IEEE Access, 2026)."
 title: "HybridAudioGenTR: Fine-Tuned CLAP-Guided Text-to-Audio Generative Augmentation for Environmental Sound Classification"
 type: software
 authors:
   - family-names: "Cellat"
     given-names: "Fatih Doğan"
     email: "fdcellat@gmail.com"
-    affiliation: "Yıldız Technical University; HDI Sigorta (Talanx Group)"
+    affiliation: "Yıldız Technical University"
   - family-names: "Noyan Tekeli"
     given-names: "Fatma"
     affiliation: "Yıldız Technical University"
@@ -25,7 +25,12 @@ preferred-citation:
   authors:
     - family-names: "Cellat"
       given-names: "Fatih Doğan"
+      affiliation: "Yıldız Technical University"
     - family-names: "Noyan Tekeli"
       given-names: "Fatma"
+      affiliation: "Yıldız Technical University"
   year: 2026
-  journal: "Submitted to IEEE Access"
+  journal: "IEEE Access"
+  volume: 14
+  doi: "10.1109/ACCESS.2026.3759101"
+  url: "https://ieeexplore.ieee.org/document/11820684"
